@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tina's Lab — Coming Soon</title>
+  <style>
+    :root {
+      --accent: #48c8f3;
+      --accent-2: #db6fd3;
+      --bg: #ffffff;
+      --text: #222222;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    
+      background: var(--bg) url('backimage.jpg') no-repeat center center / cover;
+
+    .wrap {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 4rem 1.25rem;
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      text-align: center;
+      padding: clamp(1.25rem, 4vw, 2.5rem);
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+      border: 3px solid var(--accent);
+      background: rgba(255,255,255,0.25);
+    }
+    .logo {
+      width: min(320px, 70vw);
+      height: auto;
+      margin: 0 auto 1rem;
+      display: block;
+      filter: drop-shadow(0 3px 6px rgba(0,0,0,.08));
+    }
+    h1 {
+      font-size: clamp(2rem, 6vw, 3rem);
+      line-height: 1.1;
+      margin: 0.4rem 0 0.25rem;
+      letter-spacing: -0.02em;
+    }
+    .tag {
+      display: inline-block;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .8rem;
+      color: var(--bg);
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      padding: .5rem .75rem;
+      border-radius: 999px;
+      margin-bottom: .5rem;
+    }
+    p.desc {
+  font-weight: 700;     /* κανονικό βάρος */
+  font-size: 1.rem;    /* λίγο μεγαλύτερο από το default */
+  line-height: 1.6;     /* πιο ευανάγνωστο */
+  color: #000000;          /* πιο απαλή αντίθεση σε σχέση με το h1 */
+  margin-top: 0.5rem;   /* απόσταση από τον τίτλο */
+  max-width: 600px;     /* για να μην απλώνεται πολύ σε μεγάλες οθόνες */
+}
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      padding: 1.4rem 1.2rem;
+      border-radius: 14px;
+      border: none;
+      text-decoration: none;
+      color: #fff;
+      background: var(--accent);
+      box-shadow: 0 6px 20px rgba(0,0,0,.06);
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 26px rgba(0,0,0,.08);
+      background: color-mix(in oklab, var(--accent) 85%, black);
+    }
+    .number {
+      display: block;
+      font-size: clamp(1.6rem, 6vw, 2.2rem);
+      margin-top: .65rem;
+      color: var(--accent);
+      font-weight: 900;
+      letter-spacing: .02em;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 1.25rem;
+      font-size: .85rem;
+      opacity: .6;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" role="region" aria-labelledby="title">
+      <img class="logo" src="logo.png" alt="Tina's Lab logo" />
+      <div class="tag">Coming Soon</div>
+      <h1 id="title">Οι εγγραφές ξεκίνησαν!</h1>
+      <p class="desc">Η ιστοσελίδα μας ετοιμάζεται. Καλέστε μας για να κάνετε την εγγραφή σας.</p>
+      <a class="cta" href="tel:2410663176" aria-label="Καλέστε για εγγραφή">
+        Καλέστε για εγγραφή
+      </a>      
+      <a class="number" href="tel:+2410663176">2410663176</a>
+      <footer>© <span id="year"></span> Tina&apos;s Lab</footer>
+    </section>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
